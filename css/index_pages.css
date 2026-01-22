@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+    --primary-color: #021540;
+    --secondary-color: #001E50;
+    --accent-color: #0037b3;
+    --text-color: #001a5a;
+    --background-color: #f0f4ff;
+    --card-shadow: 0 8px 16px rgba(0, 26, 90, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    display: grid;
+    grid-template:
+        "header header header" 80px
+        "aside main side" 1fr
+        "footer footer footer" 35px / 12% 1fr 12%;
+    background: url(../assets/bg_5_mejora.jpg) center / cover no-repeat;
+
+}
+
+/*+++++++++++++++++++++++++++++++++HEADER+++++++++++++++++++++++*/
+
+header {
+    grid-area: header;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 10px 16px -11px #00000088;
+    padding: 0 70px;
+    background: url(../assets/bglogin2.jpg) top / cover no-repeat;
+    color: #fff;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+/*+++++++++++++++++++++++++++++++++MAIN+++++++++++++++++++++++*/
+
+main {
+    grid-area: main;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.container-btns {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #043150;
+    font-weight: bolder;
+    margin-bottom: 8px;
+}
+
+.card {
+    min-width: 300px;
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: var(--card-shadow);
+
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.card > a {
+    width: 100%;
+}
+
+.btn {
+    width: 100%;
+    padding: 0.8em 1.5em;
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bolder;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: white;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/*+++++++++++++++++++++++++++++++++FOOTER+++++++++++++++++++++++*/
+
+footer {
+    grid-area: footer;
+    width: 100%;
+    background: url(../assets/bglogin2.jpg) center / cover no-repeat;
+}
+
+
+/*++++++++++++++++++++++++MEDIAS QUERY++++++++++++++++++++++*/
+
+@media screen and (max-width: 1114px) {
+    main form {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 835px) {
+    main form {
+        width: 90%;
+    }
+
+    main form .container_inputs {
+        width: 90%;
+    }
+
+    main form .container_inputs .title h1 {
+        font-size: 27px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    header {
+        padding: 0 50px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    header {
+        padding: 0 40px;
+    }
+}
+
+@media screen and (max-width: 557px) {
+    main form {
+        width: 95%;
+    }
+
+    main form .container_inputs {
+        width: 95%;
+    }
+
+    main form .container_inputs .title h1 {
+        font-size: 23px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    header {
+        padding: 0 25px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    header {
+        padding: 0 15px;
+    }
+
+    .card {
+        min-width: 100%;
+    }
+}
+
+@media screen and (max-width: 300px) {
+    header {
+        padding: 0 10px;
+    }
+}
